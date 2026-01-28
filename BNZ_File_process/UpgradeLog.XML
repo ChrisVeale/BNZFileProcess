@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet type='text/xsl' href='_UpgradeReport_Files/UpgradeReport.xslt'?><UpgradeLog>
+<Properties><Property Name="Solution" Value="CEEverter">
+</Property><Property Name="Solution File" Value="C:\Documents and Settings\cveale\My Documents\Visual Studio Projects\CEEverter\CEEverter.sln">
+</Property><Property Name="User Options File" Value="C:\Documents and Settings\cveale\My Documents\Visual Studio Projects\CEEverter\CEEverter.suo">
+</Property><Property Name="Date" Value="Wednesday, 27 June 2007">
+</Property><Property Name="Time" Value="9:42 a.m.">
+</Property></Properties><Event ErrorLevel="0" Project="" Source="CEEverter.sln" Description="File successfully backed up as C:\Documents and Settings\cveale\My Documents\Visual Studio Projects\CEEverter\Backup\CEEverter.sln">
+</Event><Event ErrorLevel="0" Project="" Source="CEEverter.suo" Description="File successfully backed up as C:\Documents and Settings\cveale\My Documents\Visual Studio Projects\CEEverter\Backup\CEEverter.suo">
+</Event><Event ErrorLevel="0" Project="CEEverter" Source="CEEverter.vbproj" Description="Project file successfully backed up as C:\Documents and Settings\cveale\My Documents\Visual Studio Projects\CEEverter\Backup\CEEverter.vbproj">
+</Event><Event ErrorLevel="0" Project="CEEverter" Source="CEEverter.vbproj.user" Description="Project user file successfully backed up as C:\Documents and Settings\cveale\My Documents\Visual Studio Projects\CEEverter\Backup\CEEverter.vbproj.user">
+</Event><Event ErrorLevel="0" Project="CEEverter" Source="About.vb" Description="File successfully backed up as C:\Documents and Settings\cveale\My Documents\Visual Studio Projects\CEEverter\Backup\About.vb">
+</Event><Event ErrorLevel="0" Project="CEEverter" Source="AssemblyInfo.vb" Description="File successfully backed up as C:\Documents and Settings\cveale\My Documents\Visual Studio Projects\CEEverter\Backup\AssemblyInfo.vb">
+</Event><Event ErrorLevel="0" Project="CEEverter" Source="Form1.vb" Description="File successfully backed up as C:\Documents and Settings\cveale\My Documents\Visual Studio Projects\CEEverter\Backup\Form1.vb">
+</Event><Event ErrorLevel="0" Project="CEEverter" Source="FIRE.ICO" Description="File successfully backed up as C:\Documents and Settings\cveale\My Documents\Visual Studio Projects\CEEverter\Backup\FIRE.ICO">
+</Event><Event ErrorLevel="0" Project="CEEverter" Source="About.resx" Description="File successfully backed up as C:\Documents and Settings\cveale\My Documents\Visual Studio Projects\CEEverter\Backup\About.resx">
+</Event><Event ErrorLevel="0" Project="CEEverter" Source="Form1.resx" Description="File successfully backed up as C:\Documents and Settings\cveale\My Documents\Visual Studio Projects\CEEverter\Backup\Form1.resx">
+</Event><Event ErrorLevel="0" Project="CEEverter" Source="CEEverter.vbproj" Description="Project converted successfully">
+</Event><Event ErrorLevel="3" Project="CEEverter" Source="CEEverter.vbproj" Description="Converted">
+</Event><Event ErrorLevel="0" Project="" Source="CEEverter.sln" Description="Solution converted successfully">
+</Event><Event ErrorLevel="3" Project="" Source="CEEverter.sln" Description="Converted">
+</Event><Event ErrorLevel="0" Project="CEEverter" Source="CEEverter.vbproj" Description="Scan complete: Upgrade not required for project files.">
+</Event></UpgradeLog>
